@@ -8,7 +8,7 @@ use schema raw;
 create or replace table employee (
     emp_id          varchar,
     name            varchar,
-    title           varhcar,
+    title           varchar,
     phone_number    varchar,
     email_address   varchar,
     address         varchar
